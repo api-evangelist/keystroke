@@ -64,23 +64,111 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Keystroke is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
+Keystroke (Sprint Labs, Inc., doing business as Keystroke) is a Y Combinator Winter 2024 company based in Salt Lake City, Utah, building an all-in-one platform for internal agents and workflows. Agents and workflows are written as TypeScript in the customer's own repository and deployed to a web app for the team, with a CLI, SDK and integrations documented on its Mintlify docs site. The company also publishes an agent plugin that bundles a hosted MCP gateway to a user's connected services with a using-keystroke skill. Keystroke pivoted from Buster, its original YC idea.
 
-**Areas:** Company
+**Areas:** Company · AI Agents · Workflow Automation · Internal Tools · TypeScript · MCP · Developer Tools · Y Combinator
 
 ## Keystroke on APIs.io
 
 Everything profiled for Keystroke is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/keystroke/](https://apis.io/providers/keystroke/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Keystroke MCP Server](https://apis.io/apis/keystroke/keystroke-mcp-server/) — Keystroke's hosted remote MCP server, documented as a single Streamable HTTP endpoint that gives coding agents and MCP clients (Claude Code, Cursor, others)…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Keystroke Authentication](https://apis.io/security/keystroke/keystroke-authentication/)
+- [Keystroke Domain Security](https://apis.io/security/keystroke/keystroke-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Keystroke Plans Pricing](https://apis.io/plans/keystroke/keystroke-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Keystroke Rate Limits](https://apis.io/rate-limits/keystroke/keystroke-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](http://keystroke.ai)
+- [Website](https://keystroke.ai)
+- [Documentation](https://keystroke.mintlify.app/)
+- [GitHub](https://github.com/keystrokehq)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/keystroke/](https://apis.io/providers/keystroke/).
+**Kin Score 19.5** — emerging · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 44.2 |
+| Access clarity | 23.0 |
+
+**Agent readiness 16.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/keystroke/](https://apis.io/providers/keystroke/).
 
 ## How this profile is made
 
